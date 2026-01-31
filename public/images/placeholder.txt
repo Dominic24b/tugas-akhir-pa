@@ -1,0 +1,40 @@
+# Folder untuk menyimpan gambar
+
+Letakkan gambar-gambar berikut di folder ini:
+
+## Wisata
+- pantai-wasur.jpg
+- savana-wasur.jpg  
+- mangrove.jpg
+- danau-rombebai.jpg
+
+## Penginapan
+- eco-lodge.jpg
+- nature-resort.jpg
+- guesthouse.jpg
+- mangrove-camp.jpg
+
+## Kuliner
+- ikan-bakar.jpg
+- sagu-bakar.jpg
+- udang-galah.jpg
+- papeda.jpg
+- es-kelapa.jpg
+
+## Budaya
+- tarian-yospan.jpg
+- ukiran-asmat.jpg
+- rumah-honai.jpg
+- noken.jpg
+- bakar-batu.jpg
+
+## Cagar Budaya
+- megalitik.jpg
+- gua-lukisan.jpg
+- benteng-belanda.jpg
+- makam-raja.jpg
+
+## Background
+- hero-bg.jpg (gambar hero untuk dashboard)
+
+Gunakan gambar berkualitas tinggi dengan resolusi minimal 800x600 untuk hasil terbaik.
